@@ -14,35 +14,40 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
             min-height: 100vh;
             text-align: center;
         }
         .container {
-            max-width: 800px;
-            padding: 20px;
+            max-width: 900px;
+            padding: 60px 20px;
+        }
+        header {
+            margin-bottom: 80px;
         }
         h1 {
             font-size: 3.5rem;
             font-weight: 300;
-            letter-spacing: 0.5rem;
-            margin-bottom: 10px;
+            letter-spacing: 0.6rem;
+            margin-bottom: 15px;
             text-transform: uppercase;
         }
         h2 {
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             font-weight: 400;
-            letter-spacing: 0.2rem;
+            letter-spacing: 0.3rem;
             color: #aaaaaa;
             margin-bottom: 40px;
             text-transform: uppercase;
         }
-        p {
+        .hero-desc {
             font-size: 1.1rem;
             line-height: 1.8;
             color: #e0e0e0;
             margin-bottom: 40px;
             font-weight: 300;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
         }
         .cta-button {
             display: inline-block;
@@ -51,7 +56,7 @@
             color: #ffffff;
             text-decoration: none;
             text-transform: uppercase;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             letter-spacing: 0.2rem;
             transition: all 0.3s ease;
         }
@@ -59,14 +64,132 @@
             background-color: #ffffff;
             color: #0a0a0a;
         }
+        .portfolio-section {
+            width: 100%;
+            margin-top: 60px;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 300;
+            letter-spacing: 0.4rem;
+            text-transform: uppercase;
+            margin-bottom: 60px;
+            color: #ffffff;
+            border-bottom: 1px solid #222;
+            padding-bottom: 20px;
+        }
+        .project-card {
+            margin-bottom: 80px;
+            text-align: left;
+            background: #111111;
+            padding: 25px;
+            border: 1px solid #1a1a1a;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 177.77%; /* Формат 9:16 для Shorts */
+            height: 0;
+            overflow: hidden;
+            max-width: 400px;
+            margin: 0 auto 25px auto;
+            border: 1px solid #222;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        .project-info {
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .project-title {
+            font-size: 1.2rem;
+            font-weight: 400;
+            letter-spacing: 0.15rem;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+        .project-desc {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #aaaaaa;
+            font-weight: 300;
+        }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>LUDMILA</h1>
-        <h2>AI Fashion & Visual Director</h2>
-        <p>Creating high-end AI cinematic videos and visual concepts for premium brands. Elevating fashion, textures, and digital storytelling into powerful commercial content.</p>
-        <a href="https://wa.me/380000000000" class="cta-button">Inquire Project</a>
+        <header>
+            <h1>LUDMILA</h1>
+            <h2>AI Fashion & Visual Director</h2>
+            <p class="hero-desc">Creating high-end AI cinematic videos and visual concepts for premium brands. Elevating fashion, textures, and digital storytelling into powerful commercial content.</p>
+            <a href="https://wa.me/380000000000" class="cta-button">Inquire Project</a>
+        </header>
+
+        <main class="portfolio-section">
+            <div class="section-title">Selected Campaigns</div>
+
+            <!-- Проєкт 1: Реклама кав'ярні (НОВИЙ!) -->
+            <div class="project-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/k5LNrT6wRYQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="project-info">
+                    <div class="project-title">The Artisan Cafe Concept</div>
+                    <div class="project-desc">A lifestyle commercial concept for a premium coffee brand. Focusing on warm, inviting aesthetics, cinematic close-ups, and atmospheric storytelling designed to boost brand desire.</div>
+                </div>
+            </div>
+
+            <!-- Проєкт 2: Дика природа -->
+            <div class="project-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/JW18qtgK8Kg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="project-info">
+                    <div class="project-title">The Wild Runway</div>
+                    <div class="project-desc">A high-end cinematic campaign integrating fierce animal archetypes with avant-garde luxury fashion. Dynamic lighting and fire simulation crafted for premium branding.</div>
+                </div>
+            </div>
+
+            <!-- Проєкт 3: Стріт Фейшн -->
+            <div class="project-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/7lRt4P1GkFM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="project-info">
+                    <div class="project-title">Urban Edge: Street Fashion</div>
+                    <div class="project-desc">A fast-paced, high-energy modern street style editorial. Showcasing contemporary urban aesthetics, bold attitude, and fluid transitions tailored for viral social media content.</div>
+                </div>
+            </div>
+
+            <!-- Проєкт 4: Етнобароко -->
+            <div class="project-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/hKQQv4ekLiE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="project-info">
+                    <div class="project-title">Neo-Ethnic Baroque</div>
+                    <div class="project-desc">A digital fashion editorial celebrating traditional Ukrainian heritage mixed with contemporary high fashion. Deep focus on ornate textures, intricate embroidery, and regal styling.</div>
+                </div>
+            </div>
+
+            <!-- Проєкт 5: Стихії на подіумі -->
+            <div class="project-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/BnSDFmtcErY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="project-info">
+                    <div class="project-title">Elements on Fire</div>
+                    <div class="project-desc">An avant-garde runway simulation focusing on hyper-realistic elemental forces. Showcasing complex AI fabric transformations—from flowing liquid emeralds to raw, live fire.</div>
+                </div>
+            </div>
+
+        </main>
     </div>
 </body>
 </html>
